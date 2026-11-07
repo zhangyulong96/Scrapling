@@ -1,81 +1,72 @@
 <!-- mcp-name: io.github.D4Vinci/Scrapling -->
 
 <h1 align="center">
-    <a href="https://scrapling.readthedocs.io">
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/docs/assets/cover_dark.svg?sanitize=true">
-          <img alt="Scrapling Poster" src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/docs/assets/cover_light.svg?sanitize=true">
+          <img alt="Scrapling 封面" src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/docs/assets/cover_light.svg?sanitize=true">
         </picture>
     </a>
     <br>
-    <small>Effortless Web Scraping for the Modern Web</small>
+    <small>轻松抓取现代网站</small>
 </h1>
 
 <p align="center">
-    <a href="https://trendshift.io/repositories/14244" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14244" alt="D4Vinci%2FScrapling | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-    <a href="https://www.star-history.com/d4vinci/scrapling"><img src="https://api.star-history.com/badge?repo=D4Vinci/Scrapling&type=rank" alt="Star History Rank" style="height: 55px;" height="55"/></a>
-    <br/>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_AR.md"><img alt="README بالعربية" title="README بالعربية" src="https://img.shields.io/badge/Arabic-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_ES.md"><img alt="README en Español" src="https://img.shields.io/badge/Español-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_PT_BR.md"><img alt="README em Português (Brasil)" src="https://img.shields.io/badge/Português%20(Brasil)-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_FR.md"><img alt="README en Français" src="https://img.shields.io/badge/Français-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_DE.md"><img alt="README auf Deutsch" src="https://img.shields.io/badge/Deutsch-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_CN.md"><img alt="简体中文版自述文件" src="https://img.shields.io/badge/简体中文-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_JP.md"><img alt="日本語のREADME" src="https://img.shields.io/badge/日本語-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_RU.md"><img alt="Русская версия README" src="https://img.shields.io/badge/Русский-DFE0E5"></a>
-    <a href="https://github.com/D4Vinci/Scrapling/blob/main/docs/README_KR.md"><img alt="한국어 README" src="https://img.shields.io/badge/한국어-DFE0E5"></a>
-    <br/>
-    <a href="https://github.com/D4Vinci/Scrapling/actions/workflows/tests.yml" alt="Tests">
-        <img alt="Tests" src="https://github.com/D4Vinci/Scrapling/actions/workflows/tests.yml/badge.svg"></a>
-    <a href="https://badge.fury.io/py/Scrapling" alt="PyPI version">
-        <img alt="PyPI version" src="https://badge.fury.io/py/Scrapling.svg"></a>
+    <b>简体中文</b> · <a href="docs/README_EN.md">English</a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/D4Vinci/Scrapling/actions/workflows/tests.yml" alt="测试">
+        <img alt="测试" src="https://github.com/D4Vinci/Scrapling/actions/workflows/tests.yml/badge.svg"></a>
+    <a href="https://badge.fury.io/py/Scrapling" alt="PyPI 版本">
+        <img alt="PyPI 版本" src="https://badge.fury.io/py/Scrapling.svg"></a>
     <a href="https://hub.docker.com/r/pyd4vinci/scrapling" target="_blank">
-        <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/pyd4vinci/scrapling?labelColor=%20%23FDB062&logo=Docker&labelColor=%20%23528bff"></a>
-    <a href="https://clickpy.clickhouse.com/dashboard/scrapling" rel="nofollow"><img src="https://img.shields.io/pypi/dm/scrapling" alt="PyPI package downloads"></a>
-    <a href="https://scrapling.readthedocs.io/en/latest/ai/agent-skill.html" alt="AI Agent Skill">
-        <img alt="Static Badge" src="https://img.shields.io/badge/Skill-black?style=flat&label=Agent&link=https%3A%2F%2Fscrapling.readthedocs.io%2Fen%2Flatest%2Fai%2Fagent-skill.html"></a>
-    <a href="https://clawhub.ai/D4Vinci/scrapling-official" alt="OpenClaw Skill">
-        <img alt="OpenClaw Skill" src="https://img.shields.io/badge/Clawhub-darkred?style=flat&label=OpenClaw&link=https%3A%2F%2Fclawhub.ai%2FD4Vinci%2Fscrapling-official"></a>
+        <img alt="Docker 下载次数" src="https://img.shields.io/docker/pulls/pyd4vinci/scrapling?labelColor=%20%23FDB062&logo=Docker&labelColor=%20%23528bff"></a>
+    <a href="https://clickpy.clickhouse.com/dashboard/scrapling" rel="nofollow"><img src="https://img.shields.io/pypi/dm/scrapling" alt="PyPI 包下载次数"></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/ai/agent-skill.html" alt="AI 智能体技能">
+        <img alt="Agent Skill 徽章" src="https://img.shields.io/badge/Skill-black?style=flat&label=Agent&link=https%3A%2F%2Fscrapling.readthedocs.io%2Fzh-cn%2Flatest%2Fai%2Fagent-skill.html"></a>
+    <a href="https://clawhub.ai/D4Vinci/scrapling-official" alt="OpenClaw 技能">
+        <img alt="OpenClaw 技能" src="https://img.shields.io/badge/Clawhub-darkred?style=flat&label=OpenClaw&link=https%3A%2F%2Fclawhub.ai%2FD4Vinci%2Fscrapling-official"></a>
     <br/>
     <a href="https://discord.gg/EMgGbDceNQ" alt="Discord" target="_blank">
       <img alt="Discord" src="https://img.shields.io/discord/1360786381042880532?style=social&logo=discord&link=https%3A%2F%2Fdiscord.gg%2FEMgGbDceNQ">
     </a>
-    <a href="https://x.com/Scrapling_dev" alt="X (formerly Twitter)">
-      <img alt="X (formerly Twitter) Follow" src="https://img.shields.io/twitter/follow/Scrapling_dev?style=social&logo=x&link=https%3A%2F%2Fx.com%2FScrapling_dev">
+    <a href="https://x.com/Scrapling_dev" alt="X（原 Twitter）">
+      <img alt="在 X（原 Twitter）上关注" src="https://img.shields.io/twitter/follow/Scrapling_dev?style=social&logo=x&link=https%3A%2F%2Fx.com%2FScrapling_dev">
     </a>
     <br/>
-    <a href="https://pypi.org/project/scrapling/" alt="Supported Python versions">
-        <img alt="Supported Python versions" src="https://img.shields.io/pypi/pyversions/scrapling.svg"></a>
+    <a href="https://pypi.org/project/scrapling/" alt="支持的 Python 版本">
+        <img alt="支持的 Python 版本" src="https://img.shields.io/pypi/pyversions/scrapling.svg"></a>
 </p>
 
 <p align="center">
-    <a href="https://scrapling.readthedocs.io/en/latest/parsing/selection.html"><strong>Selection methods</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/parsing/selection.html"><strong>选择方法</strong></a>
     &middot;
-    <a href="https://scrapling.readthedocs.io/en/latest/fetching/choosing.html"><strong>Fetchers</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/fetching/choosing.html"><strong>选择 Fetcher</strong></a>
     &middot;
-    <a href="https://scrapling.readthedocs.io/en/latest/spiders/architecture.html"><strong>Spiders</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/spiders/architecture.html"><strong>爬虫</strong></a>
     &middot;
-    <a href="https://scrapling.readthedocs.io/en/latest/spiders/proxy-blocking.html"><strong>Proxy Rotation</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/spiders/proxy-blocking.html"><strong>代理轮换</strong></a>
     &middot;
-    <a href="https://scrapling.readthedocs.io/en/latest/cli/overview.html"><strong>CLI</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/cli/overview.html"><strong>CLI</strong></a>
     &middot;
-    <a href="https://scrapling.readthedocs.io/en/latest/ai/mcp-server.html"><strong>MCP</strong></a>
+    <a href="https://scrapling.readthedocs.io/zh-cn/latest/ai/mcp-server.html"><strong>MCP 模式</strong></a>
 </p>
 
-Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, and concurrent crawling into one library.
+Scrapling 是一个 Python 网页抓取框架。它将快速 HTTP 请求、隐身浏览器、页面解析和并发爬取整合在一个库中。
 
-Scrape static pages, render JavaScript, interact with websites, and extract data from the API calls behind them. Build crawlers with reusable sessions, proxy rotation, automatic retries, pause/resume, and built-in data exports.
+抓取静态页面、运行 JavaScript、操作网站，并从网站的 API 中提取数据。构建爬虫时，可以复用会话、轮换代理、自动重试、暂停和恢复任务，还能直接导出数据。
 
-Use it from Python, the terminal, or your AI agent through its MCP server and Agent Skill. From extracting a few fields to collecting a whole website as clean Markdown, Scrapling covers the full scraping workflow.
+可以在 Python 和终端中使用 Scrapling，也可以通过 MCP 服务器和 Agent Skill 让 AI 智能体使用它。从提取几个字段到将整个网站保存为整洁的 Markdown 文件，Scrapling 都能完成。
 
-## What you can do with Scrapling
+## 用 Scrapling 能做什么
 
-- **[Fetch & interact](https://scrapling.readthedocs.io/en/latest/fetching/choosing.html)**: Fast HTTP requests, stealth browsers, JavaScript rendering, Cloudflare Turnstile/Interstitial handling, persistent sessions, and background API capture.
-- **[Parse & extract](https://scrapling.readthedocs.io/en/latest/parsing/selection.html)**: CSS, XPath, text and regex search, adaptive element tracking, similar-element matching, and clean Markdown output.
-- **[Crawl & export](https://scrapling.readthedocs.io/en/latest/spiders/getting-started.html)**: Concurrent spiders, proxy rotation, retries, AutoThrottle, pause/resume, streaming, ready-made templates, and JSON/JSONL/CSV/XML exports.
-- **[Scrape with AI or from your terminal](https://scrapling.readthedocs.io/en/latest/ai/mcp-server.html)**: An MCP server for AI agents to browse and extract data, an Agent Skill, CLI commands, and an interactive shell.
+- **[获取和操作页面](https://scrapling.readthedocs.io/zh-cn/latest/fetching/choosing.html)**：快速 HTTP 请求、隐身浏览器、JavaScript 渲染、处理 Cloudflare Turnstile 和 Interstitial、持久会话，以及记录后台 API 响应。
+- **[解析页面和提取数据](https://scrapling.readthedocs.io/zh-cn/latest/parsing/selection.html)**：使用 CSS、XPath、文本和正则表达式搜索，跟踪页面变化后的元素，查找相似元素，并输出整洁的 Markdown。
+- **[爬取和导出](https://scrapling.readthedocs.io/zh-cn/latest/spiders/getting-started.html)**：并发爬虫、代理轮换、重试、AutoThrottle、暂停和恢复、流式输出、现成的模板，以及 JSON、JSONL、CSV 和 XML 导出。
+- **[使用 AI 或终端抓取](https://scrapling.readthedocs.io/zh-cn/latest/ai/mcp-server.html)**：供 AI 智能体浏览网页和提取数据的 MCP 服务器、Agent Skill、CLI 命令和交互式 Shell。
 
-Start with a single page:
+从单个页面开始：
 
 ```python
 from scrapling.fetchers import Fetcher
@@ -85,7 +76,7 @@ quotes = page.css('.quote .text::text').getall()
 print(quotes)
 ```
 
-Or scale up with a spider:
+也可以用 Spider 抓取更多页面：
 
 ```python
 from scrapling.spiders import Spider, Response
@@ -106,7 +97,7 @@ print(len(result.items))
 result.items.to_json("quotes.json")
 ```
 
-This prints `10` and saves the quotes and authors to `quotes.json`.
+输出 `10`，并将名言和作者保存到 `quotes.json`。
 
 <p align="center">
     <a href="https://dataimpulse.com/?utm_source=scrapling&utm_medium=banner&utm_campaign=scrapling" target="_blank" style="display:flex; justify-content:center; padding:4px 0;">
@@ -114,7 +105,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
     </a>
 </p>
 
-# Platinum Sponsors
+# 铂金赞助商
 <table>
   <tr>
     <td width="200">
@@ -123,7 +114,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://go.nodemaven.com/scraplingoctober" target="_blank">NodeMaven</a> - The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market. Use code SCRAPLING35 for 35% discount.
+    <a href="https://go.nodemaven.com/scraplingoctober" target="_blank">NodeMaven</a> - 最高效的网页抓取与自动化代理提供商，拥有市场上质量最高的 IP。使用优惠码 SCRAPLING35 可享 35% 折扣。
     </td>
   </tr>
   <tr>
@@ -132,9 +123,9 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
         <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/HyperSolutions.png">
       </a>
     </td>
-    <td> Scrapling handles Cloudflare Turnstile. For enterprise-grade protection, <a href="https://hypersolutions.co?utm_source=github&utm_medium=readme&utm_campaign=scrapling">
+    <td> Scrapling 可处理 Cloudflare Turnstile。对于企业级保护，<a href="https://hypersolutions.co?utm_source=github&utm_medium=readme&utm_campaign=scrapling">
         <b>Hyper Solutions</b>
-      </a> provides API endpoints that generate valid antibot tokens for <b>Akamai</b>, <b>DataDome</b>, <b>Kasada</b>, and <b>Incapsula</b>. Simple API calls, no browser automation required. </td>
+      </a> 提供 API 端点，生成适用于 <b>Akamai</b>、<b>DataDome</b>、<b>Kasada</b> 和 <b>Incapsula</b> 的有效 antibot 令牌。简单的 API 调用，无需浏览器自动化。 </td>
   </tr>
   <tr>
     <td width="200">
@@ -145,8 +136,8 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
     <td>
       <a href="https://evomi.com?utm_source=github&utm_medium=banner&utm_campaign=d4vinci-scrapling">
         <b>Evomi</b>
-      </a>: residential proxies from $0.49/GB. Scraping browser with fully spoofed Chromium, residential IPs, auto CAPTCHA solving, and anti-bot bypass. </br>
-      <b>Scraper API for hassle-free results. MCP and N8N integrations are available.</b>
+      </a>：住宅代理低至 0.49 美元/GB。提供指纹全面伪装的 Chromium 抓取浏览器，配备住宅 IP，并支持自动处理验证码和绕过反机器人防护。</br>
+      <b>Scraper API 轻松获取结果。支持 MCP 和 N8N 集成。</b>
     </td>
   </tr>
   <tr>
@@ -156,7 +147,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-      <a href="https://tikhub.io/?utm_source=github.com/D4Vinci/Scrapling&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad" target="_blank">TikHub.io</a> provides 900+ stable APIs across 16+ platforms including TikTok, X, YouTube & Instagram, with 40M+ datasets. <br /> Also offers <a href="https://ai.tikhub.io/?ref=KarimShoair" target="_blank">DISCOUNTED AI models</a> - Claude, GPT, GEMINI & more up to 71% off.
+      <a href="https://tikhub.io/?utm_source=github.com/D4Vinci/Scrapling&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad" target="_blank">TikHub.io</a> 提供覆盖 16+ 平台（包括 TikTok、X、YouTube 和 Instagram）的 900+ 稳定 API，拥有 4000 万+ 数据集。<br /> 还提供<a href="https://ai.tikhub.io/?ref=KarimShoair" target="_blank">优惠 AI 模型</a> - Claude、GPT、GEMINI 等，最高优惠 71%。
     </td>
   </tr>
   <tr>
@@ -166,7 +157,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    Read a full review of <a href="https://substack.thewebscraping.club/p/scrapling-hands-on-guide?utm_source=github&utm_medium=repo&utm_campaign=scrapling" target="_blank">Scrapling on The Web Scraping Club</a> (Nov 2025), the #1 newsletter dedicated to Web Scraping.
+    阅读 <a href="https://substack.thewebscraping.club/p/scrapling-hands-on-guide?utm_source=github&utm_medium=repo&utm_campaign=scrapling" target="_blank">The Web Scraping Club 上关于 Scrapling 的完整评测</a>（2025 年 11 月），这是排名第一的网页抓取专业通讯。
     </td>
   </tr>
   <tr>
@@ -176,7 +167,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://www.swiftproxy.net/?ref=D4Vinci" target="_blank">Swiftproxy</a> provides scalable residential proxies with 80M+ IPs across 195+ countries, delivering fast, reliable connections, automatic rotation, and strong anti-block performance. Free trial available.
+    <a href="https://www.swiftproxy.net/?ref=D4Vinci" target="_blank">Swiftproxy</a> 提供可扩展的住宅代理，覆盖 195+ 国家/地区的 8000 万+ IP，提供快速可靠的连接、自动轮换和强大的防封禁功能。提供免费试用。
     </td>
   </tr>
   <tr>
@@ -186,7 +177,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=scrapling_github_sponsor" target="_blank">Byteful</a> supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code SCRAPLING10: 10% off residential proxies.
+    <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=scrapling_github_sponsor" target="_blank">Byteful</a> 提供符合道德规范的住宅、移动、ISP 和数据中心代理，以及网页抓取和 AI 自动化工具。使用优惠码 SCRAPLING10，住宅代理可享 10% 折扣。
     </td>
   </tr>
   <tr>
@@ -196,7 +187,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://proxylane.dev/scrapling?utm_source=scrapling&utm_medium=affiliate&utm_campaign=scrapling_platinum_202609&utm_content=github_readme" target="_blank">ProxyLane</a>: 90% fewer CAPTCHAs on your Scrapling runs. 28M real P2P residential devices, 98.7% clean IPs, 195 countries. City/ISP/ZIP targeting, sticky/rotating sessions, traffic never expires. Try 350 MB for $1.95. Code <strong>SCRAPEANDTAKE</strong>: <em>25% off</em>.
+    <a href="https://proxylane.dev/scrapling?utm_source=scrapling&utm_medium=affiliate&utm_campaign=scrapling_platinum_202609&utm_content=github_readme" target="_blank">ProxyLane</a>：Scrapling 运行中的 CAPTCHA 验证码减少 90%。2800 万台真实 P2P 住宅设备，干净 IP 占比 98.7%，覆盖 195 个国家。支持城市/ISP/邮政编码（ZIP）定向、固定/轮换 IP 会话，流量永不过期。花 $1.95 试用 350 MB。使用优惠码 <strong>SCRAPEANDTAKE</strong> 可享 <em>25% 折扣</em>。
     </td>
   </tr>
   <tr>
@@ -206,7 +197,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://www.lundproxy.com?utm_source=github&utm_medium=sponsorship&utm_campaign=scrapling&utm_content=text" target="_blank">LundProxy</a>: Stop paying per GB. Unlimited residential traffic, 100M+ IPs, 190+ countries. Pay by bandwidth. Request a free 50 Mbps residential proxies trial.
+    <a href="https://www.lundproxy.com?utm_source=github&utm_medium=sponsorship&utm_campaign=scrapling&utm_content=text" target="_blank">LundProxy</a>：无需再按 GB 付费。住宅代理流量不限量，1 亿+ IP，覆盖 190+ 个国家。按带宽付费。申请免费试用 50 Mbps 住宅代理。
     </td>
   </tr>
   <tr>
@@ -216,7 +207,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    <a href="https://resolvr.com/?ref=scrapling" target="_blank">Resolvr</a>: Scraping at scale means CAPTCHAs at scale. Resolvr solves reCAPTCHA and Cloudflare challenges on real devices through one API. Free beta access is available now.
+    <a href="https://resolvr.com/?ref=scrapling" target="_blank">Resolvr</a>：大规模抓取意味着大量 CAPTCHA。Resolvr 通过一个 API，在真实设备上解决 reCAPTCHA 和 Cloudflare 挑战。现在即可免费使用测试版。
     </td>
   </tr>
   <tr>
@@ -226,7 +217,7 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    hCaptcha in your Scrapling runs? <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank">NoneCap</a> returns valid hCaptcha tokens, Enterprise sitekeys included, through one API. 1,300 free credits on signup.
+    运行 Scrapling 时遇到 hCaptcha？<a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank">NoneCap</a> 通过一个 API 返回有效的 hCaptcha 令牌，支持 Enterprise 站点密钥。注册即可获得 1,300 点免费额度。
     </td>
   </tr>
   <tr>
@@ -236,13 +227,13 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
       </a>
     </td>
     <td>
-    $1/GB at <a href="https://dataimpulse.com/?utm_source=website&utm_medium=github_readme&utm_campaign=scrapling_platinum" target="_blank">DataImpulse</a>. Ethical first-party proxies. 90M+ IPs, 195+ countries. Residential, datacenter, mobile. Pay-as-you-go = no subscription. Traffic never expires.
+    <a href="https://dataimpulse.com/?utm_source=website&utm_medium=github_readme&utm_campaign=scrapling_platinum" target="_blank">DataImpulse</a>，价格为 $1/GB。符合道德规范的第一方代理。9000 万+ IP，覆盖 195+ 个国家。住宅、数据中心、移动代理。按量付费 = 无需订阅。流量永不过期。
     </td>
   </tr>
 </table>
 
-<i><sub>Do you want to show your ad here? Click [here](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=586646)</sub></i>
-# Sponsors 
+<i><sub>想在这里投放广告？点击[这里](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=586646)</sub></i>
+# 赞助商
 
 <!-- sponsors -->
 
@@ -260,109 +251,115 @@ This prints `10` and saves the quotes and authors to `quotes.json`.
 
 <!-- /sponsors -->
 
-<i><sub>Do you want to show your ad here? Click [here](https://github.com/sponsors/D4Vinci) and choose the tier that suits you!</sub></i>
+<i><sub>想在这里投放广告？点击[这里](https://github.com/sponsors/D4Vinci)，选择合适的方案！</sub></i>
 
 ---
 
-## Key Features
+## 主要功能
 
-### Spiders - A Full Crawling Framework
-- 🕷️ **Scrapy-like Spider API**: Define spiders with `start_urls`, async `parse` callbacks, and `Request`/`Response` objects.
-- ⚡ **Concurrent Crawling**: Configurable concurrency limits, per-domain throttling, and download delays.
-- 🔄 **Multi-Session Support**: Unified interface for HTTP requests, and stealthy headless browsers in a single spider - route requests to different sessions by ID.
-- 💾 **Pause & Resume**: Save pending requests and seen URLs with `crawldir`. Press Ctrl+C to stop gracefully and restart with the same directory.
-- 📡 **Streaming Mode**: Stream scraped items as they arrive via `async for item in spider.stream()` with real-time stats - ideal for UI, pipelines, and long-running crawls.
-- 🛡️ **Blocked Request Detection**: Automatic detection and retry of blocked requests with customizable logic.
-- 🚦 **AutoThrottle**: Stop guessing delays. The spider tunes the delay of each domain on its own from how fast the website responds, then doubles it (or waits what `Retry-After` asks) whenever the website starts blocking or rate-limiting you, and speeds back up once it stops.
-- 🤖 **Robots.txt Compliance**: Optional `robots_txt_obey` flag that respects `Disallow`, `Crawl-delay`, and `Request-rate` directives with per-domain caching.
-- 🧪 **Development Mode**: Cache responses to disk on the first run and replay them on subsequent runs - iterate on your `parse()` logic without re-hitting the target servers.
-- 🧩 **Ready-made Spider Templates**: Skip the boilerplate with `CrawlSpider` for rule-based link following, `SitemapSpider` for sitemap/robots.txt-driven crawls, `XMLFeedSpider`/`CSVFeedSpider` for iterating XML/RSS and CSV feeds, and `ShopifySpider` to collect products from public Shopify stores, one item per variant.
-- 🔗 **Link Extraction**: A standalone `LinkExtractor` primitive with allow/deny patterns, domain filters, CSS/XPath scoping, extension filtering, and canonicalization - use it inside the templates or on its own.
-- 📦 **Built-in Export**: Export results through hooks and your own pipeline or the built-in JSON/JSONL/CSV/XML exporters with `result.items.to_json()`, `to_jsonl()`, `to_csv()`, and `to_xml()`.
+### Spider：完整的爬虫框架
 
-### Advanced Websites Fetching with Session Support
-- **HTTP Requests**: Fast and stealthy HTTP requests with the `Fetcher` class. Can impersonate browsers' TLS fingerprint, headers, and use HTTP/3.
-- **Dynamic Loading**: Fetch dynamic websites with full browser automation through the `StealthyFetcher` class supporting Playwright's Chromium and Google's Chrome.
-- **Anti-bot Bypass**: Advanced stealth capabilities with `StealthyFetcher` and fingerprint spoofing. Can easily bypass all types of Cloudflare's Turnstile/Interstitial with automation.
-- **Session Management**: Persistent session support with `FetcherSession` and `StealthySession` classes for cookie and state management across requests.
-- **Proxy Rotation**: Built-in `ProxyRotator` with cyclic or custom rotation strategies across all session types, plus per-request proxy overrides.
-- **Domain & Ad Blocking**: Block requests to specific domains (and their subdomains) or enable built-in ad blocking (~3,500 known ad/tracker domains) in browser-based fetchers.
-- **DNS Leak Prevention**: Optional DNS-over-HTTPS support to route DNS queries through Cloudflare's DoH, preventing DNS leaks when using proxies.
-- **Remote Browsers**: Instead of launching a browser locally, connect to one that's already running through CDP with `cdp_url`, whether it's on the same machine, another host, or a managed browser provider. You can also point any browser fetcher at your own Chromium build with `executable_path`.
-- **Background API Capture**: Enable `record_requests=True` on a browser session, then search its saved responses with `session.network.search(limit=None)`. Read API data and HTTP errors across page loads without sending requests again. History is bounded and saves text response bodies.
-- **Async Support**: Complete async support across all fetchers and dedicated async session classes.
+- 🕷️ **类似 Scrapy 的 Spider API**：使用 `start_urls`、异步 `parse` 回调，以及 `Request` 和 `Response` 对象定义爬虫。
+- ⚡ **并发爬取**：设置并发请求数、每个域名的并发上限，以及下载间隔。
+- 🔄 **多种会话**：在同一个爬虫中使用 HTTP 请求和隐身无头浏览器。按会话 ID 将请求交给不同的会话处理。
+- 💾 **暂停和恢复**：用 `crawldir` 保存待处理请求和已访问的 URL。按 Ctrl+C 安全暂停，再用同一个目录启动即可继续。
+- 📡 **流式输出**：通过 `async for item in spider.stream()` 在数据提取后立即接收它，并查看实时统计信息。适合界面、数据处理流程和长时间运行的任务。
+- 🛡️ **识别被拦截的请求**：自动检测并重试被拦截的请求，也可以自定义处理逻辑。
+- 🚦 **AutoThrottle**：根据网站的响应速度，自动调整每个域名的请求间隔。如果网站拦截请求或限制频率，就将间隔加倍，或遵守 `Retry-After` 指定的等待时间。之后再逐步加快。
+- 🤖 **遵守 robots.txt**：启用 `robots_txt_obey`，即可遵守 `Disallow`、`Crawl-delay` 和 `Request-rate`。规则按域名缓存。
+- 🧪 **开发模式**：首次运行时将响应保存到磁盘，之后直接复用。这样可以修改 `parse()`，而不必再次请求服务器。
+- 🧩 **现成的爬虫模板**：使用 `CrawlSpider` 按规则跟踪链接，使用 `SitemapSpider` 从 sitemap 或 robots.txt 开始爬取，使用 `XMLFeedSpider` 和 `CSVFeedSpider` 读取 XML、RSS 和 CSV 数据源，或使用 `ShopifySpider` 获取公开 Shopify 商店的商品，每个商品变体生成一条数据。
+- 🔗 **提取链接**：`LinkExtractor` 可用模式允许或排除链接，过滤域名和文件扩展名，用 CSS 或 XPath 限定范围，并规范化 URL。它既可配合模板使用，也可单独使用。
+- 📦 **内置导出**：用钩子和自己的处理流程导出数据，或使用内置的 JSON、JSONL、CSV 和 XML 方法：`result.items.to_json()`、`to_jsonl()`、`to_csv()` 和 `to_xml()`。
 
-### Parsing and Data Extraction
-- 🔄 **Smart Element Tracking**: Relocate elements after website changes using intelligent similarity algorithms.
-- 🎯 **Smart Flexible Selection**: CSS selectors, XPath selectors, filter-based search, text search, regex search, and more.
-- 🔍 **Find Similar Elements**: Automatically locate elements similar to found elements.
+### 使用会话获取页面
 
-### AI Features
-- 🤖 **MCP Server**: Let AI chatbots and agents (Claude/Cursor/etc) scrape through Scrapling with HTTP requests, browser actions, screenshots, saved login state, and background API responses. Uses our stealthy browser with the right tools to enable suitable AI models to bypass any CAPTCHA is faces while working (not to mention our Cloudflare solver). It uses a lot of methods to reduce the content sent to the model, block ads, and protect it against Prompt-Injection. Remote browsers over CDP and HTTP transport with authentication options are included. ([demo video](https://www.youtube.com/watch?v=qyFk3ZNwOxE))
-- 🧠 **Agent Skill**: A ready-to-install [Agent Skill](https://scrapling.readthedocs.io/en/latest/ai/agent-skill.html) that teaches coding agents the whole library, so the code they write with Scrapling matches the current API instead of guessing.
-- 📚 **RAG-ready Markdown**: Turn any page into clean, sanitized, LLM-ready Markdown with one line (`page.markdown()`), or crawl a whole website into a Markdown corpus with the `ContentSpider` template, all without an LLM in the loop. ([docs](https://scrapling.readthedocs.io/en/latest/ai/building-rag-systems.html))
+- **HTTP 请求**：用 `Fetcher` 发送快速、隐蔽的 HTTP 请求。支持模拟浏览器的 TLS 指纹和请求头，也支持 HTTP/3。
+- **动态加载**：用 `StealthyFetcher` 的完整浏览器自动化功能抓取动态网站。支持 Playwright 的 Chromium 和 Google Chrome。
+- **绕过反爬检测**：`StealthyFetcher` 隐藏自动化特征并模拟浏览器指纹，能自动处理多种 Cloudflare Turnstile 和 Interstitial 验证。
+- **会话管理**：`FetcherSession` 和 `StealthySession` 可在多次请求之间保留 Cookie 和状态。
+- **代理轮换**：`ProxyRotator` 支持在所有会话类型中按顺序或自定义规则切换代理，也可以为单次请求指定代理。
+- **拦截域名和广告**：拦截指定域名及其子域名的请求，或启用浏览器 Fetcher 的广告拦截功能。内置列表包含约 3,500 个已知广告和跟踪域名。
+- **防止 DNS 泄漏**：启用 DNS-over-HTTPS，通过 Cloudflare 的 DoH 服务发送 DNS 查询，防止使用代理时泄漏 DNS。
+- **远程浏览器**：通过 CDP 和 `cdp_url` 连接已运行的浏览器，包括本机、远程服务器和浏览器服务商提供的浏览器。也可以用 `executable_path` 为任意浏览器 Fetcher 指定自己的 Chromium 程序。
+- **记录后台 API 响应**：在浏览器会话中启用 `record_requests=True`，再用 `session.network.search(limit=None)` 搜索已保存的响应。无需重复请求，即可读取多次页面访问中的 API 数据和 HTTP 错误。历史记录有大小上限，只保存文本响应的内容。
+- **异步支持**：所有 Fetcher 都支持异步操作，并提供专用的异步会话类。
 
-### High-Performance & battle-tested Architecture
-- 🚀 **Lightning Fast**: Optimized performance outperforming most Python scraping libraries.
-- 🔋 **Memory Efficient**: Optimized data structures and lazy loading for a minimal memory footprint.
-- ⚡ **Fast JSON Serialization**: 10x faster than the standard library.
-- 🏗️ **Battle tested**: Not only does Scrapling have 92% test coverage and full type hints coverage, but it has been used daily by hundreds of Web Scrapers over the past year.
+### 解析页面和提取数据
 
-### Developer/Web Scraper Friendly Experience
-- 🎯 **Interactive Web Scraping Shell**: Optional built-in IPython shell with Scrapling integration, shortcuts, and new tools to speed up Web Scraping scripts development, like converting curl requests to Scrapling requests and viewing requests results in your browser.
-- 🚀 **Use it directly from the Terminal**: Optionally, you can use Scrapling to scrape a URL without writing a single line of code!
-- 🛠️ **Rich Navigation API**: Advanced DOM traversal with parent, sibling, and child navigation methods.
-- 🧬 **Enhanced Text Processing**: Built-in regex, cleaning methods, and optimized string operations.
-- 📝 **Auto Selector Generation**: Generate robust CSS/XPath selectors for any element.
-- 🔌 **Familiar API**: Similar to Scrapy/BeautifulSoup with the same pseudo-elements used in Scrapy/Parsel.
-- 🤝 **Drop-in Scrapy Integration**: Already invested in Scrapy? Decorate any callback with `scrapling_response` to parse the responses you already fetch with Scrapling's parser, no rewrite needed.
-- 📘 **Complete Type Coverage**: Full type hints for excellent IDE support and code completion. The entire codebase is automatically scanned with **PyRight** and **MyPy** with each change.
-- 🔋 **Ready Docker image**: With each release, a Docker image containing all browsers is automatically built and pushed.
+- 🔄 **重新定位元素**：网站结构改变后，用相似度算法重新找到元素。
+- 🎯 **灵活选择**：支持 CSS、XPath、过滤器、文本、正则表达式等方式。
+- 🔍 **相似元素**：自动查找与已选元素相似的元素。
 
-## Getting Started
+### AI 功能
 
-Let's give you a quick glimpse of what Scrapling can do without deep diving.
+- 🤖 **MCP 服务器**：让 Claude、Cursor 等 AI 助手和智能体通过 Scrapling 提取数据。支持 HTTP 请求、浏览器操作、截图、保存的登录状态和后台 API 响应。它使用我们的隐身浏览器，并提供工具，让具备相应能力的模型处理 CAPTCHA，补充内置的 Cloudflare 验证处理功能。它还减少发送给模型的内容、拦截广告，并防护提示词注入。支持通过 CDP 连接远程浏览器，也支持带身份验证选项的 HTTP 连接。（[演示视频](https://www.youtube.com/watch?v=qyFk3ZNwOxE)）
+- 🧠 **Agent Skill**：可安装的 [Agent Skill](https://scrapling.readthedocs.io/zh-cn/latest/ai/agent-skill.html)，帮助编程智能体了解这个库，并编写符合当前 API 的代码。
+- 📚 **用于 RAG 的 Markdown**：用一行代码（`page.markdown()`）将页面转成适合语言模型的整洁 Markdown，或用 `ContentSpider` 模板将整个网站保存为 Markdown 文件。无需语言模型。（[文档](https://scrapling.readthedocs.io/zh-cn/latest/ai/building-rag-systems.html)）
 
-### Basic Usage
-HTTP requests with session support
+### 快速且经过实际使用
+
+- 🚀 **速度快**：经过优化，性能超过大多数 Python 网页抓取库。
+- 🔋 **内存占用低**：使用优化的数据结构，并按需加载。
+- ⚡ **快速输出 JSON**：速度是标准库的 10 倍。
+- 🏗️ **经过实际检验**：测试覆盖率达 92%，全部代码都有类型注解。过去一年中，数百人每天用它提取数据。
+
+### 开发和数据提取工具
+
+- 🎯 **交互式 Shell**：可选的 IPython Shell，内置 Scrapling、快捷命令和工具，方便快速开发抓取脚本。可将 curl 请求转成 Scrapling 请求，并在浏览器中查看结果。
+- 🚀 **命令行使用**：无需写代码，就能提取 URL 的内容。
+- 🛠️ **DOM 导航**：访问父元素、同级元素和子元素。
+- 🧬 **文本处理**：支持正则表达式、文本清理和优化的字符串操作。
+- 📝 **生成选择器**：为任意元素生成可靠的 CSS 和 XPath 选择器。
+- 🔌 **熟悉的 API**：与 Scrapy 和 BeautifulSoup 相似，并支持 Scrapy 和 Parsel 使用的伪元素。
+- 🤝 **直接集成 Scrapy**：给回调加上 `scrapling_response` 装饰器，就能用 Scrapling 解析器处理已有的 Scrapy 响应，无需重写程序。
+- 📘 **完整的类型注解**：帮助编辑器检查和补全代码。每次修改都会用 **PyRight** 和 **MyPy** 自动检查全部代码。
+- 🔋 **现成的 Docker 镜像**：每次发布新版本时，自动构建并发布包含所有浏览器的 Docker 镜像。
+
+## 入门
+
+下面是一些常见用法。
+
+### 基本用法
+使用会话发送 HTTP 请求
 ```python
 from scrapling.fetchers import Fetcher, FetcherSession
 
-with FetcherSession(impersonate='chrome') as session:  # Use latest version of Chrome's TLS fingerprint
+with FetcherSession(impersonate='chrome') as session:  # 使用 Chrome 的最新版本 TLS fingerprint
     page = session.get('https://quotes.toscrape.com/', stealthy_headers=True)
     quotes = page.css('.quote .text::text').getall()
 
-# Or use one-off requests
+# 或使用一次性请求
 page = Fetcher.get('https://quotes.toscrape.com/')
 quotes = page.css('.quote .text::text').getall()
 ```
-Advanced stealth mode
+隐身模式
 ```python
 from scrapling.fetchers import StealthyFetcher, StealthySession
 
-with StealthySession(headless=True, solve_cloudflare=True) as session:  # Keep the browser open until you finish
+with StealthySession(headless=True, solve_cloudflare=True) as session:  # 保持浏览器打开直到完成
     page = session.fetch('https://nopecha.com/demo/cloudflare', google_search=False)
     data = page.css('#padded_content a').getall()
 
-# Or use one-off request style, it opens the browser for this request, then closes it after finishing
+# 或使用一次性请求样式，为此请求打开浏览器，完成后关闭
 page = StealthyFetcher.fetch('https://nopecha.com/demo/cloudflare', solve_cloudflare=True)
 data = page.css('#padded_content a').getall()
 ```
-Full browser automation
+完整的浏览器自动化
 ```python
 from scrapling.fetchers import StealthyFetcher, StealthySession
 
-with StealthySession(headless=True, disable_resources=False, network_idle=True) as session:  # Keep the browser open until you finish
+with StealthySession(headless=True, disable_resources=False, network_idle=True) as session:  # 保持浏览器打开直到完成
     page = session.fetch('https://quotes.toscrape.com/', load_dom=False)
-    data = page.xpath('//span[@class="text"]/text()').getall()  # XPath selector if you prefer it
+    data = page.xpath('//span[@class="text"]/text()').getall()  # 如果您偏好 XPath 选择器
 
-# Or use one-off request style, it opens the browser for this request, then closes it after finishing
+# 或使用一次性请求样式，为此请求打开浏览器，完成后关闭
 page = StealthyFetcher.fetch('https://quotes.toscrape.com/')
 data = page.css('.quote .text::text').getall()
 ```
 
-### Spiders
-Build full crawlers with concurrent requests, multiple session types, and pause/resume:
+### Spider
+构建支持并发请求、多种会话、暂停和恢复的完整爬虫：
 ```python
 from scrapling.spiders import Spider, Response
 
@@ -370,23 +367,23 @@ class QuotesSpider(Spider):
     name = "quotes"
     start_urls = ["https://quotes.toscrape.com/"]
     concurrent_requests = 10
-    
+
     async def parse(self, response: Response):
         for quote in response.css('.quote'):
             yield {
                 "text": quote.css('.text::text').get(),
                 "author": quote.css('.author::text').get(),
             }
-            
+
         next_page = response.css('.next a')
         if next_page:
             yield response.follow(next_page[0].attrib['href'])
 
 result = QuotesSpider().start()
-print(f"Scraped {len(result.items)} quotes")
+print(f"抓取了 {len(result.items)} 条引用")
 result.items.to_json("quotes.json")
 ```
-Use multiple session types in a single spider:
+在同一个 Spider 中使用多种会话：
 ```python
 from scrapling.spiders import Spider, Request, Response
 from scrapling.fetchers import FetcherSession, AsyncStealthySession
@@ -394,81 +391,81 @@ from scrapling.fetchers import FetcherSession, AsyncStealthySession
 class MultiSessionSpider(Spider):
     name = "multi"
     start_urls = ["https://example.com/"]
-    
+
     def configure_sessions(self, manager):
         manager.add("fast", FetcherSession(impersonate="chrome"))
         manager.add("stealth", AsyncStealthySession(headless=True), lazy=True)
-    
+
     async def parse(self, response: Response):
         for link in response.css('a::attr(href)').getall():
-            # Route protected pages through the stealth session
+            # 将受保护的页面路由到隐秘 Session
             if "protected" in link:
                 yield Request(link, sid="stealth")
             else:
-                yield Request(link, sid="fast", callback=self.parse)  # explicit callback
+                yield Request(link, sid="fast", callback=self.parse)  # 显式 callback
 ```
-Pause and resume long crawls with checkpoints by running the spider like this:
+保存进度，就能暂停和恢复长时间运行的任务。这样启动 Spider：
 ```python
 QuotesSpider(crawldir="./crawl_data").start()
 ```
-With `crawldir` set, press Ctrl+C to save pending requests and seen URLs. Restart with the same `crawldir` to resume. Save scraped items separately.
+设置 `crawldir` 后，按 Ctrl+C 保存待处理请求和已访问 URL。使用同一个 `crawldir` 重启即可继续。请单独保存提取的数据。
 
-Or skip writing the crawling logic altogether with the ready-made templates, like pulling an entire Shopify store's catalog:
+也可以使用现成的模板，例如获取整个 Shopify 商店的商品目录：
 ```python
 from scrapling.spiders import ShopifySpider
 
 class MyStore(ShopifySpider):
     target_website = "example.com"
 
-result = MyStore().start()  # Every product in the store, one item per variant
+result = MyStore().start()  # 店铺中的所有商品，每个变体一条记录
 ```
-The template reads products exposed through public collection endpoints, one item per variant.
+模板从公开的商品集合接口读取商品，每个商品变体生成一条数据。
 
-### Advanced Parsing & Navigation
+### 高级解析与导航
 ```python
 from scrapling.fetchers import Fetcher
 
-# Rich element selection and navigation
+# 丰富的元素选择和导航
 page = Fetcher.get('https://quotes.toscrape.com/')
 
-# Get quotes with multiple selection methods
-quotes = page.css('.quote')  # CSS selector
+# 使用多种选择方法获取引用
+quotes = page.css('.quote')  # CSS 选择器
 quotes = page.xpath('//div[@class="quote"]')  # XPath
-quotes = page.find_all('div', {'class': 'quote'})  # BeautifulSoup-style
-# Same as
+quotes = page.find_all('div', {'class': 'quote'})  # BeautifulSoup 风格
+# 等同于
 quotes = page.find_all('div', class_='quote')
 quotes = page.find_all(['div'], class_='quote')
-quotes = page.find_all(class_='quote')  # and so on...
-# Find element by text content
+quotes = page.find_all(class_='quote')  # 等等...
+# 按文本内容查找元素
 quotes = page.find_by_text('Albert Einstein', first_match=False)
 
-# Advanced navigation
+# 高级导航
 quote_text = page.css('.quote')[0].css('.text::text').get()
-quote_texts = page.css('.quote').css('.text::text').getall()  # Chained selectors
+quote_texts = page.css('.quote').css('.text::text').getall()  # 链式选择器
 first_quote = page.css('.quote')[0]
 author = first_quote.css('.author::text').get()
 next_quote = first_quote.next
 parent_container = first_quote.parent
 
-# Element relationships and similarity
+# 元素关系和相似性
 similar_elements = first_quote.find_similar()
 below_elements = first_quote.below_elements
 ```
-You can use the parser right away if you don't want to fetch websites like below:
+也可以直接使用解析器，无需先获取网页：
 ```python
 from scrapling.parser import Selector
 
 page = Selector("<html>...</html>")
 ```
-And it works precisely the same way!
+用法相同。
 
-### Async Session Management Examples
+### 异步会话示例
 ```python
 import asyncio
 from scrapling.fetchers import FetcherSession, AsyncStealthySession
 
 async def main():
-    async with FetcherSession(http3=True) as http_session:  # `FetcherSession` is context-aware and can work in both sync/async patterns
+    async with FetcherSession(http3=True) as http_session:  # `FetcherSession` 能识别上下文，同时支持同步和异步用法
         page1 = await http_session.get('https://quotes.toscrape.com/')
         page2 = await http_session.get('https://quotes.toscrape.com/page/2/', impersonate='chrome')
         print(len(page1.css('.quote')), len(page2.css('.quote')))
@@ -481,18 +478,18 @@ async def main():
 asyncio.run(main())
 ```
 
-## CLI & Interactive Shell
+## CLI 和交互式 Shell
 
-Scrapling includes a powerful command-line interface:
+也可以在终端中使用 Scrapling：
 
 [![asciicast](https://asciinema.org/a/736339.svg)](https://asciinema.org/a/736339)
 
-Launch the interactive Web Scraping shell
+启动交互式网页抓取 Shell：
 ```bash
 pip install "scrapling[shell]"
 scrapling shell
 ```
-Extract pages to a file directly without programming. Use `--css-selector` to pick the content, or `--ai-targeted` to select and sanitize the `body` content. Use `.txt` for text, `.md` for Markdown, or `.html` for HTML.
+无需编程即可将页面直接提取到文件。使用 `--css-selector` 选择内容，或用 `--ai-targeted` 选择并清理 `body` 内容。使用 `.txt` 输出文本、`.md` 输出 Markdown，或 `.html` 输出 HTML。
 ```bash
 scrapling extract get 'https://quotes.toscrape.com/' quotes.md
 scrapling extract get 'https://quotes.toscrape.com/' quotes.txt --css-selector '.quote' --impersonate 'chrome'
@@ -501,110 +498,110 @@ scrapling extract fetch 'https://nopecha.com/demo/cloudflare' captchas.html --cs
 ```
 
 > [!NOTE]
-> There are many additional features, but we want to keep this page concise, including the MCP server and the interactive Web Scraping Shell. Check out the full documentation [here](https://scrapling.readthedocs.io/en/latest/)
+> 更多功能，包括 MCP 服务器和交互式 Shell，请查看[完整文档](https://scrapling.readthedocs.io/zh-cn/latest/)。
 
-## Performance Benchmarks
+## 性能测试
 
-Scrapling isn't just powerful-it's also blazing fast. The following benchmarks compare Scrapling's parser with the latest versions of other popular libraries.
+Scrapling 的速度也很出色。下面对比它的解析器和其他常用库的最新版本。
 
-### Text Extraction Speed Test (5000 nested elements)
+### 文本提取速度（5,000 个嵌套元素）
 
-| # |      Library      | Time (ms) | vs Scrapling | 
+| # |         库         | 时间（毫秒）  | 相对 Scrapling |
 |---|:-----------------:|:---------:|:------------:|
 | 1 |     Scrapling     |   1.99    |     1.0x     |
 | 2 |   Parsel/Scrapy   |   2.06    |    1.035     |
-| 3 |     Raw Lxml      |   2.56    |    1.286     |
+| 3 |     原生 Lxml      |   2.56    |    1.286     |
 | 4 |      PyQuery      |   23.98   |     ~12x     |
 | 5 |    Selectolax     |  197.02   |     ~99x     |
 | 6 |  MechanicalSoup   |  1545.15  |   ~776.5x    |
-| 7 |   BS4 with Lxml   |  1562.1   |   ~785.0x    |
-| 8 | BS4 with html5lib |  3412.73  |   ~1714.9x   |
+| 7 |   BS4 + Lxml   |  1562.1   |   ~785.0x    |
+| 8 | BS4 + html5lib |  3412.73  |   ~1714.9x   |
 
 
-### Element Similarity & Text Search Performance
+### 相似元素和文本搜索
 
-Scrapling's adaptive element finding capabilities significantly outperform alternatives:
+Scrapling 的自适应元素查找比其他方案更快：
 
-| Library     | Time (ms) | vs Scrapling |
+| 库           | 时间（毫秒） | 相对 Scrapling |
 |-------------|:---------:|:------------:|
 | Scrapling   |    2.3    |     1.0x     |
 | AutoScraper |   12.58   |    5.47x     |
 
 
-> All benchmarks represent averages of 100+ runs. See [benchmarks.py](https://github.com/D4Vinci/Scrapling/blob/main/benchmarks.py) for methodology.
+> 每项结果都是至少 100 次运行的平均值。测试方法见 [benchmarks.py](https://github.com/D4Vinci/Scrapling/blob/main/benchmarks.py)。
 
-## Installation
+## 安装
 
-Scrapling requires Python 3.10 or higher:
+Scrapling 需要 Python 3.10 或更高版本：
 
 ```bash
 pip install scrapling
 ```
 
 > [!IMPORTANT]
-> This installation only includes the parser engine and its dependencies, without any fetchers or commandline dependencies. So importing anything from `scrapling.fetchers` or `scrapling.spiders`, like in the examples above, will raise `ModuleNotFoundError` with this installation alone. If you are going to use any of the fetchers or spiders, install the fetchers' dependencies first as shown below.
+> 这个命令只安装解析器及其依赖，不包含 Fetcher 或命令行工具。仅安装这些依赖后，像上面的示例那样从 `scrapling.fetchers` 或 `scrapling.spiders` 导入内容，会出现 `ModuleNotFoundError`。要使用 Fetcher 或 Spider，请先按下文安装 Fetcher 的依赖。
 
-### Optional Dependencies
+### 可选依赖
 
-1. If you are going to use any of the extra features below, the fetchers, or their classes, you will need to install fetchers' dependencies and their browser dependencies as follows:
+1. 要使用 Fetcher、相关类或下列扩展功能，请先安装 Fetcher 和浏览器的依赖：
     ```bash
     pip install "scrapling[fetchers]"
-    
+
     scrapling install           # normal install
     scrapling install  --force  # force reinstall
     ```
 
-    This downloads all browsers, along with their system dependencies and fingerprint manipulation dependencies.
+    这会下载所有浏览器、所需的系统依赖，以及修改浏览器指纹的工具。
 
-    Or you can install them from the code instead of running a command like this:
+    也可以在 Python 代码中安装，无需运行命令：
     ```python
     from scrapling.cli import install
-    
+
     install([], standalone_mode=False)          # normal install
     install(["--force"], standalone_mode=False) # force reinstall
     ```
 
-2. Extra features:
-   - Install the MCP server feature:
+2. 扩展功能：
+   - 安装 MCP 服务器：
        ```bash
        pip install "scrapling[ai]"
        ```
-   - Install dependencies for ([building RAG systems](https://scrapling.readthedocs.io/en/latest/ai/building-rag-systems.html)):
+   - 安装[构建 RAG 系统](https://scrapling.readthedocs.io/zh-cn/latest/ai/building-rag-systems.html)所需的依赖：
        ```bash
        pip install "scrapling[rag]"
        ```
-   - Install shell features (Web Scraping shell and the `extract` command): 
+   - 安装交互式 Shell 和 `extract` 命令：
        ```bash
        pip install "scrapling[shell]"
        ```
-   - Install everything: 
+   - 安装所有功能：
        ```bash
        pip install "scrapling[all]"
        ```
-   Run `scrapling install` when you need browser fetchers. HTTP requests do not need a browser installation.
+   如果要使用浏览器 Fetcher，请运行 `scrapling install`。HTTP 请求不需要安装浏览器。
 
 ### Docker
-You can also install a Docker image with all extras and browsers with the following command from DockerHub:
+也可以从 DockerHub 下载包含所有扩展功能和浏览器的 Docker 镜像：
 ```bash
 docker pull pyd4vinci/scrapling
 ```
-Or download it from the GitHub registry:
+或从 GitHub 容器仓库下载：
 ```bash
 docker pull ghcr.io/d4vinci/scrapling:latest
 ```
-This image is automatically built and pushed using GitHub Actions and the repository's main branch.
+镜像基于仓库的主分支构建，由 GitHub Actions 自动发布。
 
-## Contributing
+## 贡献
 
-We welcome contributions! Please read our [contributing guidelines](https://github.com/D4Vinci/Scrapling/blob/main/CONTRIBUTING.md) before getting started.
+欢迎参与项目！开始前，请阅读[贡献指南](https://github.com/D4Vinci/Scrapling/blob/main/CONTRIBUTING.md)。
 
-## Disclaimer
+## 免责声明
 
 > [!CAUTION]
-> This library is provided for educational and research purposes only. By using this library, you agree to comply with local and international data scraping and privacy laws. The authors and contributors are not responsible for any misuse of this software. Always respect the terms of service of websites and robots.txt files.
+> 本库仅用于学习和研究。使用本库即表示同意遵守当地和国际上的数据抓取及隐私法律。作者和贡献者不对软件被滥用承担责任。请遵守网站的服务条款和 robots.txt 文件。
 
-## 🎓 Citations
-If you have used our library for research purposes please quote us with the following reference:
+## 🎓 引用
+如果在研究中使用本库，请按以下格式引用：
 ```text
   @misc{scrapling,
     author = {Karim Shoair},
@@ -615,14 +612,14 @@ If you have used our library for research purposes please quote us with the foll
   }
 ```
 
-## License
+## 许可证
 
-This work is licensed under the BSD-3-Clause License.
+本项目使用 BSD-3-Clause 许可证。
 
-## Acknowledgments
+## 致谢
 
-This project includes code adapted from:
-- Parsel (BSD License)-Used for [translator](https://github.com/D4Vinci/Scrapling/blob/main/scrapling/core/translator.py) submodule
+本项目包含改编自以下项目的代码：
+- Parsel（BSD 许可证）：用于 [translator](https://github.com/D4Vinci/Scrapling/blob/main/scrapling/core/translator.py) 子模块
 
 ---
-<div align="center"><small>Designed & crafted with ❤️ by Karim Shoair.</small></div><br>
+<div align="center"><small>由 Karim Shoair 用❤️设计和制作。</small></div><br>
