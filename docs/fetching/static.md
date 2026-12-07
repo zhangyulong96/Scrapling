@@ -7,6 +7,8 @@ description: "Send sync or async HTTP requests with browser impersonation, cooki
 
 The `Fetcher` class provides rapid and lightweight HTTP requests using the high-performance `curl_cffi` library with a lot of stealth capabilities.
 
+See [Internal IP checks](choosing.md#internal-ip-checks) to block non-public IPs.
+
 !!! success "Prerequisites"
 
     1. You've completed or read the [Fetchers basics](../fetching/choosing.md) page to understand what the [Response object](../fetching/choosing.md#response-object) is and which fetcher to use.
@@ -49,7 +51,7 @@ All methods for making requests here share some arguments, so let's discuss them
     2. The available browsers to impersonate, along with their corresponding versions, are automatically displayed in the argument autocompletion and updated with each `curl_cffi` update.<br/>
     3. If any of the arguments `impersonate` or `stealthy_headers` are enabled, the fetchers will automatically generate real browser headers that match the browser version used.
 
-Other than this, for further customization, you can pass any arguments that `curl_cffi` supports for any method if that method doesn't already support them.
+You can pass other `curl_cffi` request options, except stream bodies and `multipart`. See [File uploads](#file-uploads) for sending prepared bytes.
 
 ### Text encoding
 
@@ -176,6 +178,24 @@ page = await AsyncFetcher.delete('https://example.com/resource/123')
 page = await AsyncFetcher.delete('https://example.com/resource/123', stealthy_headers=True, impersonate="chrome")
 page = await AsyncFetcher.delete('https://example.com/resource/123', proxy='http://username:password@localhost:8030')
 ```
+
+### File uploads
+
+Read files before sending them. File objects, `BytesIO`, and iterators passed through `data` or `content` raise `TypeError`, as do `multipart` objects. Normal form data and `json` still work.
+
+For a raw file upload, send the file bytes with their content type.
+
+```python
+from pathlib import Path
+from scrapling.fetchers import Fetcher
+
+body = Path("report.csv").read_bytes()
+page = Fetcher.post("https://example.com/upload", content=body, headers={"Content-Type": "text/csv"})
+```
+
+The same arguments work with `AsyncFetcher`, both modes of `FetcherSession`, and spider requests.
+
+The full upload is held in memory. Prepare the body once and reuse it for repeated requests so duplicate filtering and caching can use the same fingerprint.
 
 ## Session Management
 
